@@ -1,0 +1,8 @@
+1. Why did you use article (or section) for your projects?
+Each project sits inside an <article> tag since it works as standalone content, while <section> collects all of them beneath one heading.
+
+2. A CSS rule is not working. Name two possible reasons.
+The stylesheet might not be linked properly, or another rule with higher specificity may be overriding it.
+
+3. What does box-sizing: border-box do?
+It counts padding and border toward the declared width and height, keeping the box from growing larger than the size you set.

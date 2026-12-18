@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  background: #f7f7f5;
+  color: #161916;
+}
+
+header {
+  background: #161916;
+  color: #f4f6f2;
+  padding: 18px 30px;
+}
+
+.header-inner {
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+h1 {
+  color: #7a9e7e;
+  margin: 0 0 10px;
+}
+
+h2 {
+  color: #161916;
+  margin-top: 0;
+}
+
+h3 {
+  color: #3d5a40;
+  margin-top: 0;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: #f4f6f2;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 4px 2px;
+}
+
+nav a:hover,
+nav a.active {
+  color: #7a9e7e;
+  text-decoration: underline;
+}
+
+main {
+  max-width: 960px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #d5ddd1;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 16px 0;
+}
+
+.about-layout {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.profile-photo {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 3px solid #7a9e7e;
+  object-fit: cover;
+}
+
+.about-text {
+  flex: 1 1 280px;
+}
+
+.interests-list {
+  padding-left: 20px;
+  margin: 0;
+}
+
+.interests-list li {
+  margin-bottom: 8px;
+}
+
+.section-intro {
+  color: #525b53;
+  margin-top: 0;
+}
+
+.project-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.project-card {
+  flex: 1 1 260px;
+  margin: 6px 0;
+}
+
+.meta {
+  color: #525b53;
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: -4px;
+}
+
+fieldset {
+  background: #e8ede5;
+  border: 1px solid #d5ddd1;
+  border-radius: 8px;
+  padding: 18px;
+  margin: 0;
+}
+
+legend {
+  font-weight: bold;
+  color: #161916;
+  padding: 0 8px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 4px;
+  font-weight: bold;
+  color: #161916;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #b5c4b0;
+  border-radius: 6px;
+  font: inherit;
+  background: #ffffff;
+  color: #161916;
+}
+
+input:focus,
+textarea:focus {
+  outline: 2px solid #7a9e7e;
+  outline-offset: 2px;
+  border-color: #3d5a40;
+}
+
+button {
+  margin-top: 16px;
+  padding: 10px 20px;
+  background: #161916;
+  color: #f4f6f2;
+  border: 0;
+  border-radius: 6px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #3d5a40;
+}
+
+footer {
+  text-align: center;
+  color: #525b53;
+  padding: 24px 16px;
+  font-size: 14px;
+}
